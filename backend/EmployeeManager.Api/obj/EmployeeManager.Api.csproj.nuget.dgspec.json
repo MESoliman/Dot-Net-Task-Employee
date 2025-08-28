@@ -1,0 +1,228 @@
+{
+  "format": 1,
+  "restore": {
+    "/home/soliman/Projects/EmployeeManager/backend/EmployeeManager.Api/EmployeeManager.Api.csproj": {}
+  },
+  "projects": {
+    "/home/soliman/Projects/EmployeeManager/backend/EmployeeManager.Api/EmployeeManager.Api.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "/home/soliman/Projects/EmployeeManager/backend/EmployeeManager.Api/EmployeeManager.Api.csproj",
+        "projectName": "EmployeeManager.Api",
+        "projectPath": "/home/soliman/Projects/EmployeeManager/backend/EmployeeManager.Api/EmployeeManager.Api.csproj",
+        "packagesPath": "/home/soliman/.nuget/packages/",
+        "outputPath": "/home/soliman/Projects/EmployeeManager/backend/EmployeeManager.Api/obj/",
+        "projectStyle": "PackageReference",
+        "configFilePaths": [
+          "/home/soliman/.nuget/NuGet/NuGet.Config"
+        ],
+        "originalTargetFrameworks": [
+          "net8.0"
+        ],
+        "sources": {
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net8.0": {
+            "targetAlias": "net8.0",
+            "projectReferences": {
+              "/home/soliman/Projects/EmployeeManager/backend/EmployeeManager.Core/EmployeeManager.Core.csproj": {
+                "projectPath": "/home/soliman/Projects/EmployeeManager/backend/EmployeeManager.Core/EmployeeManager.Core.csproj"
+              },
+              "/home/soliman/Projects/EmployeeManager/backend/EmployeeManager.Data/EmployeeManager.Data.csproj": {
+                "projectPath": "/home/soliman/Projects/EmployeeManager/backend/EmployeeManager.Data/EmployeeManager.Data.csproj"
+              }
+            }
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        }
+      },
+      "frameworks": {
+        "net8.0": {
+          "targetAlias": "net8.0",
+          "dependencies": {
+            "Microsoft.AspNetCore.OpenApi": {
+              "target": "Package",
+              "version": "[8.0.19, )"
+            },
+            "Microsoft.EntityFrameworkCore.Sqlite": {
+              "target": "Package",
+              "version": "[9.0.8, )"
+            },
+            "Swashbuckle.AspNetCore": {
+              "target": "Package",
+              "version": "[6.6.2, )"
+            }
+          },
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.AspNetCore.App": {
+              "privateAssets": "none"
+            },
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "/usr/share/dotnet/sdk/8.0.413/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "/home/soliman/Projects/EmployeeManager/backend/EmployeeManager.Core/EmployeeManager.Core.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "/home/soliman/Projects/EmployeeManager/backend/EmployeeManager.Core/EmployeeManager.Core.csproj",
+        "projectName": "EmployeeManager.Core",
+        "projectPath": "/home/soliman/Projects/EmployeeManager/backend/EmployeeManager.Core/EmployeeManager.Core.csproj",
+        "packagesPath": "/home/soliman/.nuget/packages/",
+        "outputPath": "/home/soliman/Projects/EmployeeManager/backend/EmployeeManager.Core/obj/",
+        "projectStyle": "PackageReference",
+        "configFilePaths": [
+          "/home/soliman/.nuget/NuGet/NuGet.Config"
+        ],
+        "originalTargetFrameworks": [
+          "net8.0"
+        ],
+        "sources": {
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net8.0": {
+            "targetAlias": "net8.0",
+            "projectReferences": {}
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        }
+      },
+      "frameworks": {
+        "net8.0": {
+          "targetAlias": "net8.0",
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "/usr/share/dotnet/sdk/8.0.413/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "/home/soliman/Projects/EmployeeManager/backend/EmployeeManager.Data/EmployeeManager.Data.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "/home/soliman/Projects/EmployeeManager/backend/EmployeeManager.Data/EmployeeManager.Data.csproj",
+        "projectName": "EmployeeManager.Data",
+        "projectPath": "/home/soliman/Projects/EmployeeManager/backend/EmployeeManager.Data/EmployeeManager.Data.csproj",
+        "packagesPath": "/home/soliman/.nuget/packages/",
+        "outputPath": "/home/soliman/Projects/EmployeeManager/backend/EmployeeManager.Data/obj/",
+        "projectStyle": "PackageReference",
+        "configFilePaths": [
+          "/home/soliman/.nuget/NuGet/NuGet.Config"
+        ],
+        "originalTargetFrameworks": [
+          "net8.0"
+        ],
+        "sources": {
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net8.0": {
+            "targetAlias": "net8.0",
+            "projectReferences": {
+              "/home/soliman/Projects/EmployeeManager/backend/EmployeeManager.Core/EmployeeManager.Core.csproj": {
+                "projectPath": "/home/soliman/Projects/EmployeeManager/backend/EmployeeManager.Core/EmployeeManager.Core.csproj"
+              }
+            }
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        }
+      },
+      "frameworks": {
+        "net8.0": {
+          "targetAlias": "net8.0",
+          "dependencies": {
+            "Microsoft.EntityFrameworkCore.Design": {
+              "include": "Runtime, Build, Native, ContentFiles, Analyzers, BuildTransitive",
+              "suppressParent": "All",
+              "target": "Package",
+              "version": "[9.0.8, )"
+            },
+            "Microsoft.EntityFrameworkCore.Sqlite": {
+              "target": "Package",
+              "version": "[9.0.8, )"
+            },
+            "Microsoft.EntityFrameworkCore.Tools": {
+              "include": "Runtime, Build, Native, ContentFiles, Analyzers, BuildTransitive",
+              "suppressParent": "All",
+              "target": "Package",
+              "version": "[9.0.8, )"
+            }
+          },
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "/usr/share/dotnet/sdk/8.0.413/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    }
+  }
+}

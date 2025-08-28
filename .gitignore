@@ -1,0 +1,15 @@
+# Node (Angular frontend)
+frontend/node_modules
+frontend/dist
+
+# .NET (backend)
+backend/bin
+backend/obj
+
+# OS/system
+.DS_Store
+Thumbs.db
+
+# IDEs/editors
+.vscode
+.idea

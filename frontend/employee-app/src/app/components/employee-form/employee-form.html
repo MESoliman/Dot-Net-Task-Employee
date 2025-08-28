@@ -1,0 +1,129 @@
+<div class="form-overlay">
+  <div class="form-container">
+    <div class="form-header">
+      <h3>{{ isEditing ? 'Edit Employee' : 'Add New Employee' }}</h3>
+      <button class="close-btn" (click)="onCancel()">&times;</button>
+    </div>
+
+    <form (ngSubmit)="onSubmit()" #employeeForm="ngForm">
+      <!-- Error message -->
+      @if (error) {
+        <div class="error-message">
+          {{ error }}
+        </div>
+      }
+
+      <!-- First Name -->
+      <div class="form-group">
+        <label for="firstName">First Name *</label>
+        <input 
+          type="text" 
+          id="firstName" 
+          name="firstName"
+          [(ngModel)]="formData.firstName"
+          required
+          #firstName="ngModel"
+          class="form-control"
+          [class.invalid]="firstName.invalid && firstName.touched">
+        @if (firstName.invalid && firstName.touched) {
+          <div class="field-error">
+            First name is required
+          </div>
+        }
+      </div>
+
+      <!-- Last Name -->
+      <div class="form-group">
+        <label for="lastName">Last Name *</label>
+        <input 
+          type="text" 
+          id="lastName" 
+          name="lastName"
+          [(ngModel)]="formData.lastName"
+          required
+          #lastName="ngModel"
+          class="form-control"
+          [class.invalid]="lastName.invalid && lastName.touched">
+        @if (lastName.invalid && lastName.touched) {
+          <div class="field-error">
+            Last name is required
+          </div>
+        }
+      </div>
+
+      <!-- Email -->
+      <div class="form-group">
+        <label for="email">Email *</label>
+        <input 
+          type="email" 
+          id="email" 
+          name="email"
+          [(ngModel)]="formData.email"
+          required
+          email
+          #email="ngModel"
+          class="form-control"
+          [class.invalid]="email.invalid && email.touched">
+        @if (email.invalid && email.touched) {
+          <div class="field-error">
+            @if (email.errors?.['required']) {
+              <span>Email is required</span>
+            }
+            @if (email.errors?.['email']) {
+              <span>Please enter a valid email</span>
+            }
+          </div>
+        }
+      </div>
+
+      <!-- Department -->
+      <div class="form-group">
+        <label for="department">Department</label>
+        <input 
+          type="text" 
+          id="department" 
+          name="department"
+          [(ngModel)]="formData.department"
+          class="form-control"
+          placeholder="e.g., IT, HR, Sales">
+      </div>
+
+      <!-- Position -->
+      <div class="form-group">
+        <label for="position">Position</label>
+        <input 
+          type="text" 
+          id="position" 
+          name="position"
+          [(ngModel)]="formData.position"
+          class="form-control"
+          placeholder="e.g., Software Developer, Manager">
+      </div>
+
+      <!-- Hire Date -->
+      <div class="form-group">
+        <label for="hireDate">Hire Date</label>
+        <input 
+          type="date" 
+          id="hireDate" 
+          name="hireDate"
+          [(ngModel)]="formData.hireDate"
+          class="form-control">
+      </div>
+
+      <!-- Form buttons -->
+      <div class="form-actions">
+        <button type="button" class="btn btn-cancel" (click)="onCancel()" [disabled]="loading">
+          Cancel
+        </button>
+        <button type="submit" class="btn btn-primary" [disabled]="loading || !employeeForm.form.valid">
+          @if (loading) {
+            <span>Saving...</span>
+          } @else {
+            <span>{{ isEditing ? 'Update' : 'Save' }}</span>
+          }
+        </button>
+      </div>
+    </form>
+  </div>
+</div>
